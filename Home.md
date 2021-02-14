@@ -73,7 +73,7 @@ Example:
 ### Filter 
 | Class | Method | Description | Return type
 |-|-|-|-|
-| `File`/`Folder` | `whereNameIs`, `whereNameNot` | Select paths where name matches pattern | `File`/`Folder` |
+| `File`/`Folder` | `whereNameIs`, `whereNameIsNot` | Select paths where name matches pattern | `File`/`Folder` |
 | `File`/`Folder` | `whereParentIs`, `whereParentIsNot` | Select paths where parent directory matches pattern| `File`/`Folder` |
 | `File`/`Folder` | `whereRootIs`, `whereRootIsNot` | Select paths where root matches pattern | `File`/`Folder` |
 | `File` | `whereStemIs`, `whereStemIsNot` | Select paths where stem matches pattern | `File` |
