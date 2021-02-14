@@ -89,7 +89,9 @@ Example:
 | `File` | `createEmptyFile` | Create an empty file | - |
 | `File` | `fopen` | Wrapper for built-in `fopen` | `double`; `char` |
 | `File` | `open` | Open file and return file ID and `onCleanup` object, which closes the file on destruction. Create parent folder if necessary. Raise error on failure. | `double`; `onCleanup` |
-| `File` | `copyToFolder` | Copy files to folder preserving their name | - |
+| `File` | `copyToFolder` | Copy file to folder preserving their name | - |
+| `File` | `moveToFolder` | Move file to folder | - |
+| `File` | `delete` | Delete file if it exists | - |
 | `Folder` | `cd` | Wrapper for built-in `cd` | `Folder` |
 | `Folder` | `mkdir` | Wrapper for built-in `mkdir` | - |
 
