@@ -22,9 +22,7 @@ The Path repo consists of the two classes `File` and `Folder` which represent fi
 | `File`/`Folder` | `hasRoot`, `hasNotRoot` | Whether root matches pattern | `logical` |
 | `File` | `hasStem`, `hasNotStem` | Whether file name without extension matches pattern | `logical` |
 | `File` | `hasExtension`, `hasNotExtension` | Whether extension matches pattern | `logical` |
-| `File`/`Folder` | `hasRoot` | Whether root matches pattern | `logical` |
-| `File`/`Folder` | `isAbsolute` | Whether path is absolute | `logical` |
-| `File`/`Folder` | `isRelative` |  Whether path is relative | `logical` |
+| `File`/`Folder` | `isAbsolute`, `isRelative` | Whether path is absolute or relative | `logical` |
 
 ### Join
 | Class | Method | Description | Return type
@@ -46,8 +44,14 @@ The Path repo consists of the two classes `File` and `Folder` which represent fi
 | `File`/`Folder` | `==`, `eq` | Whether path strings are equal | `logical` |
 | `File`/`Folder` | `~=`, `ne` | Whether path strings are unequal | `logical` |
 
-
-
+### Filter 
+| Class | Method | Description | Return type
+|-|-|-|-|
+| `File`/`Folder` | `whereNameIs`, `whereNameNot` | Select paths where name matches pattern | `logical` |
+| `File`/`Folder` | `whereParentIs`, `whereParentIsNot` | Select paths where parent directory matches pattern| `logical` |
+| `File`/`Folder` | `whereRootIs`, `whereRootIsNot` | Select paths where root matches pattern | `logical` |
+| `File` | `whereStemIs`, `whereStemIsNot` | Select paths where stem matches pattern | `logical` |
+| `File` | `whereExtensionIs`, `whereExtensionIsNot` | Select paths where extension matches pattern | `logical` |
 
 ### File system interaction
 | Class | Method | Description | Return type
