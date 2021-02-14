@@ -89,8 +89,10 @@ Example:
 | `File` | `createEmptyFile` | Create an empty file | - |
 | `File` | `fopen` | Wrapper for built-in `fopen` | `double`; `char` |
 | `File` | `open` | Open file and return file ID and `onCleanup` object, which closes the file on destruction. Create parent folder if necessary. Raise error on failure. | `double`; `onCleanup` |
-| `Folder` | `mkdir` | Wrapper for built-in `mkdir` | - |
 | `File` | `copyToFolder` | Copy files to folder preserving their name | - |
+| `Folder` | `cd` | Wrapper for built-in `cd` | `Folder` |
+| `Folder` | `mkdir` | Wrapper for built-in `mkdir` | - |
+
 
 ### Array
 | Class | Method | Description | Return type
