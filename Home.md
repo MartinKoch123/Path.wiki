@@ -2,7 +2,7 @@
 
 The Path repo consists of the two classes `File` and `Folder` which represent file and folder paths, respectively.
 
-Construct `File` and `Folder` objects by providing the constructor with one or multiple arguments of type `string` vector, `char` vector, `cell` of `string` or `char` vectors. They paths may contain path separator characters.
+Construct `File` and `Folder` objects by providing the constructors with one or multiple arguments of type `string` vector, `char` vector, `cell` of `string` or `char` vectors. The paths may contain path separator characters.
 
 Example:
 ```Matlab
