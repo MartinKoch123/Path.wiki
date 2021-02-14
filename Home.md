@@ -115,3 +115,4 @@ Example:
 | Class | Method | Description | Return type
 |-|-|-|-|
 | `File`/`Folder` | `disp` | Display in console | - |
+| `File`/`Folder` | `help` | Open documentation web page | - |
