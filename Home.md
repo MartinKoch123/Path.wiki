@@ -97,7 +97,7 @@ Example:
 | `Folder` | `cd` | Wrapper for built-in `cd` | `Folder` |
 | `Folder` | `mkdir` | Wrapper for built-in `mkdir` | - |
 | `Folder` | `containedFiles` | List files in that folder | `File` |
-| `Folder` | `containedSubfiles` | List in that folder and all subdirectories | `File` |
+| `Folder` | `containedSubfiles` | List files in that folder and all subdirectories | `File` |
 
 
 ### Array
