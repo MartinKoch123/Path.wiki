@@ -17,8 +17,21 @@ The Path repo consists of the two classes `File` and `Folder` which represent fi
 | `File`/`Folder` | `root` | First directory element of absolute paths | `Folder` |
 | `File` | `stem` | File name without extension | `string` |
 | `File` | `extension` | File extension | `string` |
+| `File`/`Folder` | `hasName`, `hasNotName` | Whether name matches pattern | `logical` |
+| `File`/`Folder` | `hasParent`, `hasNotParent` | Whether parent directory matches pattern | `logical` |
+| `File`/`Folder` | `hasRoot`, `hasNotRoot` | Whether root matches pattern | `logical` |
+| `File` | `hasStem`, `hasNotStem` | Whether file name without extension matches pattern | `logical` |
+| `File` | `hasExtension`, `hasNotExtension` | Whether extension matches pattern | `logical` |
+| `File`/`Folder` | `hasRoot` | Whether root matches pattern | `logical` |
 | `File`/`Folder` | `isAbsolute` | Whether path is absolute | `logical` |
 | `File`/`Folder` | `isRelative` |  Whether path is relative | `logical` |
+
+### Join
+| Class | Method | Description | Return type
+|-|-|-|-|
+| `Folder` | `/`, `\`, `append` | Join paths. Deduce if file or folder. | `File`/`Folder` |
+| `Folder` | `appendFile` | Join folder and file path. | `File` |
+| `File` | `appendFolder` | Join two folder paths. | `Folder` |
 
 ### Edit
 | Class | Method | Description | Return type
@@ -32,6 +45,9 @@ The Path repo consists of the two classes `File` and `Folder` which represent fi
 |-|-|-|-|
 | `File`/`Folder` | `==`, `eq` | Whether path strings are equal | `logical` |
 | `File`/`Folder` | `~=`, `ne` | Whether path strings are unequal | `logical` |
+
+
+
 
 ### File system interaction
 | Class | Method | Description | Return type
