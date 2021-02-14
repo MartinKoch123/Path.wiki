@@ -33,7 +33,7 @@ The Path repo consists of the two classes `File` and `Folder` which represent fi
 |-|-|-|-|
 | `Folder` | `/`, `\`, `append` | Join paths. Deduce if file or folder. | `File`/`Folder` |
 | `Folder` | `appendFile` | Join folder and file path. | `File` |
-| `File` | `appendFolder` | Join two folder paths. | `Folder` |
+| `Folder` | `appendFolder` | Join two folder paths. | `Folder` |
 
 ### Edit
 | Class | Method | Description | Return type
