@@ -81,3 +81,7 @@ The Path repo consists of the two classes `File` and `Folder` which represent fi
 | `File.ofCaller` | Path of Matlab file executing this method | `File` |
 | `Folder.ofCaller` | Folder of Matlab file executing this method | `Folder` |
 
+### Other
+| Class | Method | Description | Return type
+|-|-|-|-|
+| `File`/`Folder` | `disp` | Display in console | - |
