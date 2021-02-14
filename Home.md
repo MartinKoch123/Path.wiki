@@ -51,11 +51,11 @@ The Path repo consists of the two classes `File` and `Folder` which represent fi
 ### Filter 
 | Class | Method | Description | Return type
 |-|-|-|-|
-| `File`/`Folder` | `whereNameIs`, `whereNameNot` | Select paths where name matches pattern | `logical` |
-| `File`/`Folder` | `whereParentIs`, `whereParentIsNot` | Select paths where parent directory matches pattern| `logical` |
-| `File`/`Folder` | `whereRootIs`, `whereRootIsNot` | Select paths where root matches pattern | `logical` |
-| `File` | `whereStemIs`, `whereStemIsNot` | Select paths where stem matches pattern | `logical` |
-| `File` | `whereExtensionIs`, `whereExtensionIsNot` | Select paths where extension matches pattern | `logical` |
+| `File`/`Folder` | `whereNameIs`, `whereNameNot` | Select paths where name matches pattern | `File`/`Folder` |
+| `File`/`Folder` | `whereParentIs`, `whereParentIsNot` | Select paths where parent directory matches pattern| `File`/`Folder` |
+| `File`/`Folder` | `whereRootIs`, `whereRootIsNot` | Select paths where root matches pattern | `File`/`Folder` |
+| `File` | `whereStemIs`, `whereStemIsNot` | Select paths where stem matches pattern | `File` |
+| `File` | `whereExtensionIs`, `whereExtensionIsNot` | Select paths where extension matches pattern | `File` |
 
 ### File system interaction
 | Class | Method | Description | Return type
