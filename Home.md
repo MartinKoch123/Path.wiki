@@ -1,0 +1,63 @@
+# Path documentation
+
+The Path repo consists of the two classes `File` and `Folder` which represent file and folder paths, respectively.
+
+## Reference
+
+### Properties
+
+| Class | Method | Description | Return type
+|-|-|-|-|
+| `File`/`Folder` | `disp` | Display in console | - |
+| `File`/`Folder` | `string`| Convert to string | `string `|
+| `File`/`Folder` | `char` | Convert to char array | `char `|
+| `File`/`Folder` | `charCell` | Convert to cell of char arrays | `cell `|
+| `File`/`Folder` | `name` | File or folder name without directory | `File`/`Folder` |
+| `File`/`Folder` | `parent` | Parent directory | `Folder` |
+| `File`/`Folder` | `root` | First directory element of absolute paths | `Folder` |
+| `File` | `stem` | File name without extension | `string` |
+| `File` | `extension` | File extension | `string` |
+| `File`/`Folder` | `isAbsolute` | Whether path is absolute | `logical` |
+| `File`/`Folder` | `isRelative` |  Whether path is relative | `logical` |
+
+### Edit
+| Class | Method | Description | Return type
+|-|-|-|-|
+| `File`/`Folder` | `setName` | Set file or folder name without directory | `File`/`Folder` |
+| `File`/`Folder` | `setParent` | Set parent directory | `File`/`Folder` |
+| `File` | `setStem` | Set file name without extension | `File` |
+
+### Compare
+| Class | Method | Description | Return type
+|-|-|-|-|
+| `File`/`Folder` | `==`, `eq` | Whether path strings are equal | `logical` |
+| `File`/`Folder` | `~=`, `ne` | Whether path strings are unequal | `logical` |
+
+### File system interaction
+| Class | Method | Description | Return type
+|-|-|-|-|
+| `File`/`Folder` | `exists`| Whether file or folder exists in filesystem | `logical` |
+| `File`/`Folder` | `mustExist` | Raise error if file or folder does not exist | - |
+| `File`/`Folder` | `dir` | Wrapper for built-in `dir` | `struct` |
+| `File`/`Folder` | `modificationDate` | Date and time of last modification | `datetime` |
+| `File` | `createEmptyFile` | Create an empty file | - |
+| `File` | `fopen` | Wrapper for built-in `fopen` | `double`; `char` |
+| `File` | `open` | Open file and return file ID and `onCleanup` object, which closes the file on destruction. Create parent folder if necessary. Raise error on failure. | `double`; `onCleanup` |
+| `Folder` | `mkdir` | Wrapper for built-in `mkdir` | - |
+| `File` | `copyToFolder` | Copy files to folder preserving their name | - |
+
+### Array
+| Class | Method | Description | Return type
+|-|-|-|-|
+| `File`/`Folder` | `count` | Number of elements | `double` |
+| `File`/`Folder` | `sort` | Sort by path string | `File`/`Folder`; `double` |
+| `File`/`Folder` | `unique_` | Wrapper for built-in `unique` | `File`/`Folder`; `double`; `double` |
+
+### Factories
+| Method | Description | Return type
+|-|-|-|
+| `File.ofMatlabElement` | Path of Matlab file on the Matlab search path | `File` |
+| `Folder.ofMatlabElement` | Folder of Matlab file on the Matlab search path | `Folder` |
+| `File.ofCaller` | Path of Matlab file executing this method | `File` |
+| `Folder.ofCaller` | Folder of Matlab file executing this method | `Folder` |
+
