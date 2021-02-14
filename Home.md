@@ -2,6 +2,28 @@
 
 The Path repo consists of the two classes `File` and `Folder` which represent file and folder paths, respectively.
 
+Construct `File` and `Folder` objects by providing the constructor with one or multiple arguments of type `string` vector, `char` vector, `cell` of `string` or `char` vectors. They paths may contain path separator characters.
+
+Example:
+```Matlab
+>> files = File(["Inventions\FlyingCar.slx", "Inventions\DrivingPlane.slx"], '..\Documents\StateSecrets.pdf; C:\Skynet.exe')
+
+     File("Inventions\FlyingCar.slx")
+     File("Inventions\DrivingPlane.slx")
+     File("..\Documents\StateSecrets.pdf")
+     File("C:\Skynet.exe")
+```
+
+The objects allow you to use the methods listed below.
+
+Example:
+```Matlab
+>> files.whereExtensionIs(".slx").stem
+
+    "FlyingCar"    "DrivingPlane"
+```
+
+
 ## Reference
 
 ### Type conversions 
