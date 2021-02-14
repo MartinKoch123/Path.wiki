@@ -89,11 +89,15 @@ Example:
 | `File` | `createEmptyFile` | Create an empty file | - |
 | `File` | `fopen` | Wrapper for built-in `fopen` | `double`; `char` |
 | `File` | `open` | Open file and return file ID and `onCleanup` object, which closes the file on destruction. Create parent folder if necessary. Raise error on failure. | `double`; `onCleanup` |
+| `File` | `readText` | Read text file | `string` |
+| `File` | `writeText` | Write text file | - |
 | `File` | `copyToFolder` | Copy file to folder preserving their name | - |
 | `File` | `moveToFolder` | Move file to folder | - |
 | `File` | `delete` | Delete file if it exists | - |
 | `Folder` | `cd` | Wrapper for built-in `cd` | `Folder` |
 | `Folder` | `mkdir` | Wrapper for built-in `mkdir` | - |
+| `Folder` | `containedFiles` | List files in that folder | `File` |
+| `Folder` | `containedSubfiles` | List in that folder and all subdirectories | `File` |
 
 
 ### Array
@@ -102,6 +106,7 @@ Example:
 | `File`/`Folder` | `count` | Number of elements | `double` |
 | `File`/`Folder` | `sort` | Sort by path string | `File`/`Folder`; `double` |
 | `File`/`Folder` | `unique_` | Wrapper for built-in `unique` | `File`/`Folder`; `double`; `double` |
+| `File`/`Folder` | `deal` | Distribute array objects among output arguments | `File`/`Folder`; `File`/`Folder`; ... |
 
 ### Factories
 | Method | Description | Return type
