@@ -4,14 +4,18 @@ The Path repo consists of the two classes `File` and `Folder` which represent fi
 
 ## Reference
 
+### Type conversions 
+
+| Class | Method | Description | Return type
+|-|-|-|-|
+| `File`/`Folder` | `string`| Convert to string | `string `|
+| `File`/`Folder` | `char` | Convert to char array | `char `|
+| `File`/`Folder` | `charCell` | Convert to cell of char arrays | `cell `|
+
 ### Properties
 
 | Class | Method | Description | Return type
 |-|-|-|-|
-| `File`/`Folder` | `disp` | Display in console | - |
-| `File`/`Folder` | `string`| Convert to string | `string `|
-| `File`/`Folder` | `char` | Convert to char array | `char `|
-| `File`/`Folder` | `charCell` | Convert to cell of char arrays | `cell `|
 | `File`/`Folder` | `name` | File or folder name without directory | `File`/`Folder` |
 | `File`/`Folder` | `parent` | Parent directory | `Folder` |
 | `File`/`Folder` | `root` | First directory element of absolute paths | `Folder` |
