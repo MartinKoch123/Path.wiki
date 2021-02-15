@@ -94,8 +94,9 @@ Example:
 | `File` | `copyToFolder` | Copy file to folder preserving their name | - |
 | `File` | `moveToFolder` | Move file to folder | - |
 | `File` | `delete` | Delete file if it exists | - |
+| `File` | `bytes` | File size in bytes | - |
 | `Folder` | `cd` | Wrapper for built-in `cd` | `Folder` |
-| `Folder` | `mkdir` | Wrapper for built-in `mkdir` | - |
+| `Folder` | `mkdir` | Create folder if it does not already exist | - |
 | `Folder` | `containedFiles` | List files in that folder | `File` |
 | `Folder` | `containedSubfiles` | List files in that folder and all subdirectories | `File` |
 
