@@ -6,10 +6,10 @@ Construct `File` and `Folder` objects by providing the constructors with one or 
 
 Example:
 ```Matlab
->> files = File(["Inventions\FlyingCar.slx", "Inventions\DrivingPlane.slx"], '..\Documents\StateSecrets.pdf; C:\Skynet.exe')
+>> files = File(["models\FlyingCar.slx", "models\DrivingPlane.slx"], '..\Docs\StateSecrets.pdf; C:\Skynet.exe')
 
-     File("Inventions\FlyingCar.slx")
-     File("Inventions\DrivingPlane.slx")
+     File("models\FlyingCar.slx")
+     File("models\DrivingPlane.slx")
      File("..\Documents\StateSecrets.pdf")
      File("C:\Skynet.exe")
 ```
@@ -63,6 +63,7 @@ Example:
 | `File`/`Folder` | `setName` | Set file or folder name without directory | `File`/`Folder` |
 | `File`/`Folder` | `setParent` | Set parent directory | `File`/`Folder` |
 | `File` | `setStem` | Set file name without extension | `File` |
+| `File` | `setExtension` | Set file extension | `File` |
 
 ### Compare
 | Class | Method | Description | Return type
