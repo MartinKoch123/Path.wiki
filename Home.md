@@ -6,7 +6,7 @@ Construct `File` and `Folder` objects by providing the constructors with one or 
 
 Example:
 ```Matlab
->> files = File(["models\FlyingCar.slx", "models\DrivingPlane.slx"], '..\Docs\StateSecrets.pdf; C:\Skynet.exe')
+>> files = File(["models\FlyingCar.slx", "models\DrivingPlane.slx", "..\Docs\StateSecrets.pdf", "C:\Skynet.exe"])
 
      File("models\FlyingCar.slx")
      File("models\DrivingPlane.slx")
