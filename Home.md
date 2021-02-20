@@ -43,6 +43,9 @@ Example:
 | `File`/`Folder` | `root` | First directory element of absolute paths | `Folder` |
 | `File` | `stem` | File name without extension | `string` |
 | `File` | `extension` | File extension | `string` |
+| `File`/`Folder` | `parts` | Split path into list comprising root, folders and name | `string` |
+| `File`/`Folder` | `absolute` | Absolute path assuming the current working directory as reference | `File`/`Folder` |
+| `File`/`Folder` | `relative` | Path relative to reference directory | `File`/`Folder` |
 | `File`/`Folder` | `hasName`, `hasNotName` | Whether name matches pattern | `logical` |
 | `File`/`Folder` | `hasParent`, `hasNotParent` | Whether parent directory matches pattern | `logical` |
 | `File`/`Folder` | `hasRoot`, `hasNotRoot` | Whether root matches pattern | `logical` |
