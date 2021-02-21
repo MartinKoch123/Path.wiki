@@ -32,7 +32,7 @@ Example:
 |-|-|-|-|
 | `File`/`Folder` | `string`| Convert to string | `string `|
 | `File`/`Folder` | `char` | Convert to char array | `char `|
-| `File`/`Folder` | `charCell` | Convert to cell of char arrays | `cell `|
+| `File`/`Folder` | `cellstr` | Convert to cell of char arrays | `cell `|
 
 ### Properties
 
@@ -44,6 +44,7 @@ Example:
 | `File` | `stem` | File name without extension | `string` |
 | `File` | `extension` | File extension | `string` |
 | `File`/`Folder` | `parts` | Split path into list comprising root, folders and name | `string` |
+| `File`/`Folder` | `strlength` | Number of characters in the path string | `double` |
 | `File`/`Folder` | `absolute` | Absolute path assuming the current working directory as reference | `File`/`Folder` |
 | `File`/`Folder` | `relative` | Path relative to reference directory | `File`/`Folder` |
 | `File`/`Folder` | `hasName`, `hasNotName` | Whether name matches pattern | `logical` |
@@ -65,8 +66,11 @@ Example:
 |-|-|-|-|
 | `File`/`Folder` | `setName` | Set file or folder name without directory | `File`/`Folder` |
 | `File`/`Folder` | `setParent` | Set parent directory | `File`/`Folder` |
+| `File`/`Folder` | `setRoot` | Set first directory element | `File`/`Folder` |
 | `File` | `setStem` | Set file name without extension | `File` |
 | `File` | `setExtension` | Set file extension | `File` |
+| `File`/`Folder` | `addSuffix` | Add string to the end of the path | `File`/`Folder` |
+| `File` | `addStemSuffix` | Add string to the end of the file stem | `File` |
 
 ### Compare
 | Class | Method | Description | Return type
@@ -89,7 +93,7 @@ Example:
 | `File`/`Folder` | `exists`| Whether file or folder exists in filesystem | `logical` |
 | `File`/`Folder` | `mustExist` | Raise error if file or folder does not exist | - |
 | `File`/`Folder` | `dir` | Wrapper for built-in `dir` | `struct` |
-| `File`/`Folder` | `modificationDate` | Date and time of last modification | `datetime` |
+| `File`/`Folder` | `modifiedDate` | Date and time of last modification | `datetime` |
 | `File` | `createEmptyFile` | Create an empty file | - |
 | `File` | `fopen` | Wrapper for built-in `fopen` | `double`; `char` |
 | `File` | `open` | Open file and return file ID and `onCleanup` object, which closes the file on destruction. Create parent folder if necessary. Raise error on failure. | `double`; `onCleanup` |
@@ -103,6 +107,7 @@ Example:
 | `Folder` | `mkdir` | Create folder if it does not already exist | - |
 | `Folder` | `containedFiles` | List files in that folder | `File` |
 | `Folder` | `containedSubfiles` | List files in that folder and all subdirectories | `File` |
+| `Folder` | `tempFile` | Append random unique file name | `File` |
 
 
 ### Array
@@ -116,6 +121,10 @@ Example:
 ### Factories
 | Method | Description | Return type
 |-|-|-|
+| `Folder.current` | Current working directory; wrapper for built-in `pwd` | `Folder` |
+| `Folder.home` | User home directory | `Folder` |
+| `Folder.temp` | Temporary folder; wrapper for built-in `tempdir` | `Folder` |
+| `File.temp` | Random unique file in temporary folder; wrapper for built-in `tempname` | `Folder` |
 | `File.ofMatlabElement` | Path of Matlab file on the Matlab search path | `File` |
 | `Folder.ofMatlabElement` | Folder of Matlab file on the Matlab search path | `Folder` |
 | `File.ofCaller` | Path of Matlab file executing this method | `File` |
