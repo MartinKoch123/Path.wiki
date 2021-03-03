@@ -108,6 +108,7 @@ Example:
 | `Folder` | `containedFiles` | List files in that folder | `File` |
 | `Folder` | `containedSubfiles` | List files in that folder and all subdirectories | `File` |
 | `Folder` | `tempFile` | Append random unique file name | `File` |
+| `Folder` | `rmdir` | Wrapper for built-in `rmdir` | - |
 
 
 ### Array
