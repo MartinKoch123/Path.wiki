@@ -105,8 +105,8 @@ Example:
 | `File` | `bytes` | File size in bytes | - |
 | `Folder` | `cd` | Wrapper for built-in `cd` | `Folder` |
 | `Folder` | `mkdir` | Create folder if it does not already exist | - |
-| `Folder` | `containedFiles` | List files in that folder | `File` |
-| `Folder` | `containedSubfiles` | List files in that folder and all subdirectories | `File` |
+| `Folder` | `listFiles` | List files in that folder | `File` |
+| `Folder` | `listDeepFiles` | List files in that folder and all subdirectories | `File` |
 | `Folder` | `tempFile` | Append random unique file name | `File` |
 | `Folder` | `rmdir` | Wrapper for built-in `rmdir` | - |
 
