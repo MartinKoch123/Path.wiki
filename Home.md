@@ -100,6 +100,7 @@ Example:
 | `File` | `readText` | Read text file | `string` |
 | `File` | `writeText` | Write text file | - |
 | `File` | `copyToFolder` | Copy file to folder preserving their name | - |
+| `File` | `move` | Move file to new file path (rename) | - |
 | `File` | `moveToFolder` | Move file to folder | - |
 | `File` | `delete` | Delete file if it exists | - |
 | `File` | `bytes` | File size in bytes | - |
@@ -114,6 +115,7 @@ Example:
 ### Array
 | Class | Method | Description | Return type
 |-|-|-|-|
+| `File`/`Folder` | `isEmpty` | Check if array is empty | `logical` |
 | `File`/`Folder` | `count` | Number of elements | `double` |
 | `File`/`Folder` | `sort` | Sort by path string | `File`/`Folder`; `double` |
 | `File`/`Folder` | `unique_` | Wrapper for built-in `unique` | `File`/`Folder`; `double`; `double` |
