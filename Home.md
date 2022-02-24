@@ -92,10 +92,10 @@ Example:
 |-|-|-|-|
 | `File`/`Folder` | `exists`| Whether file or folder exists in filesystem | `logical` |
 | `File`/`Folder` | `mustExist` | Raise error if file or folder does not exist | - |
-| `File`/`Folder` | `dir` | Wrapper for built-in `dir` | `struct` |
+| `File`/`Folder` | `dir` | Wrapper for built-in [`dir`](https://www.mathworks.com/help/matlab/ref/dir.html) | `struct` |
 | `File`/`Folder` | `modifiedDate` | Date and time of last modification | `datetime` |
 | `File` | `createEmptyFile` | Create an empty file | - |
-| `File` | `fopen` | Wrapper for built-in `fopen` | `double`; `char` |
+| `File` | `fopen` | Wrapper for built-in [`fopen`](https://www.mathworks.com/help/matlab/ref/fopen.html) | `double`; `char` |
 | `File` | `open` | Open file and return file ID and `onCleanup` object, which closes the file on destruction. Create parent folder if necessary. Raise error on failure. | `double`; `onCleanup` |
 | `File` | `readText` | Read text file | `string` |
 | `File` | `writeText` | Write text file | - |
@@ -104,12 +104,12 @@ Example:
 | `File` | `moveToFolder` | Move file to folder | - |
 | `File` | `delete` | Delete file if it exists | - |
 | `File` | `bytes` | File size in bytes | - |
-| `Folder` | `cd` | Wrapper for built-in `cd` | `Folder` |
+| `Folder` | `cd` | Wrapper for built-in [`cd`](https://www.mathworks.com/help/matlab/ref/cd.html) | `Folder` |
 | `Folder` | `mkdir` | Create folder if it does not already exist | - |
 | `Folder` | `listFiles` | List files in that folder | `File` |
 | `Folder` | `listDeepFiles` | List files in that folder and all subdirectories | `File` |
 | `Folder` | `tempFile` | Append random unique file name | `File` |
-| `Folder` | `rmdir` | Wrapper for built-in `rmdir` | - |
+| `Folder` | `rmdir` | Wrapper for built-in [`rmdir`](https://www.mathworks.com/help/matlab/ref/rmdir.html) | - |
 
 
 ### Array
@@ -118,16 +118,16 @@ Example:
 | `File`/`Folder` | `isEmpty` | Check if array is empty | `logical` |
 | `File`/`Folder` | `count` | Number of elements | `double` |
 | `File`/`Folder` | `sort` | Sort by path string | `File`/`Folder`; `double` |
-| `File`/`Folder` | `unique_` | Wrapper for built-in `unique` | `File`/`Folder`; `double`; `double` |
+| `File`/`Folder` | `unique_` | Wrapper for built-in [`unique`](https://www.mathworks.com/help/matlab/ref/unique.html) | `File`/`Folder`; `double`; `double` |
 | `File`/`Folder` | `deal` | Distribute array objects among output arguments | `File`/`Folder`; `File`/`Folder`; ... |
 
 ### Factories
 | Method | Description | Return type
 |-|-|-|
-| `Folder.current` | Current working directory; wrapper for built-in `pwd` | `Folder` |
+| `Folder.current` | Current working directory; wrapper for built-in [`pwd`](https://www.mathworks.com/help/matlab/ref/pwd.html) | `Folder` |
 | `Folder.home` | User home directory | `Folder` |
-| `Folder.temp` | Temporary folder; wrapper for built-in `tempdir` | `Folder` |
-| `File.temp` | Random unique file in temporary folder; wrapper for built-in `tempname` | `Folder` |
+| `Folder.temp` | Temporary folder; wrapper for built-in [`tempdir`](https://www.mathworks.com/help/matlab/ref/tempdir.html) | `Folder` |
+| `File.temp` | Random unique file in temporary folder; wrapper for built-in [`tempname`](https://www.mathworks.com/help/matlab/ref/tempname.html) | `Folder` |
 | `File.ofMatlabElement` | Path of Matlab file on the Matlab search path | `File` |
 | `Folder.ofMatlabElement` | Folder of Matlab file on the Matlab search path | `Folder` |
 | `File.ofCaller` | Path of Matlab file executing this method | `File` |
