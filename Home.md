@@ -99,6 +99,7 @@ Example:
 | `File` | `open` | Open file and return file ID and `onCleanup` object, which closes the file on destruction. Create parent folder if necessary. Raise error on failure. | `double`; `onCleanup` |
 | `File` | `readText` | Read text file | `string` |
 | `File` | `writeText` | Write text file | - |
+| `File` | `copy` | Copy file to new file path | - |
 | `File` | `copyToFolder` | Copy file to folder preserving their name | - |
 | `File` | `move` | Move file to new file path (rename) | - |
 | `File` | `moveToFolder` | Move file to folder | - |
