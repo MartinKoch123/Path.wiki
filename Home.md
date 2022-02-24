@@ -100,9 +100,9 @@ Example:
 | `File` | `readText` | Read text file | `string` |
 | `File` | `writeText` | Write text file | - |
 | `File` | `copy` | Copy file to new file path | - |
-| `File` | `copyToFolder` | Copy file to folder preserving their name | - |
+| `File` | `copyToFolder` | Copy file to folder preserving the file name | - |
 | `File` | `move` | Move file to new file path (rename) | - |
-| `File` | `moveToFolder` | Move file to folder | - |
+| `File` | `moveToFolder` | Move file to folder preserving the file name | - |
 | `File` | `delete` | Delete file if it exists | - |
 | `File` | `bytes` | File size in bytes | - |
 | `Folder` | `cd` | Wrapper for built-in [`cd`](https://www.mathworks.com/help/matlab/ref/cd.html) | `Folder` |
