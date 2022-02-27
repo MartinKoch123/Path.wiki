@@ -128,6 +128,9 @@ Example:
 | `Folder.home` | User home directory | `Folder` |
 | `Folder.temp` | Temporary folder; wrapper for built-in [`tempdir`](https://www.mathworks.com/help/matlab/ref/tempdir.html) | `Folder` |
 | `File.temp` | Random unique file in temporary folder; wrapper for built-in [`tempname`](https://www.mathworks.com/help/matlab/ref/tempname.html) | `Folder` |
+| `Folder.matlab` | Matlab install directory; wrapper for built-in [`matlabroot`](https://www.mathworks.com/help/matlab/ref/matlabroot.html) | `Folder` |
+| `Folder.searchPath` | Folders on Matlab search path; wrapper for built-in [`path`](https://www.mathworks.com/help/matlab/ref/path.html) | `Folder` |
+| `Folder.userPath` | Matlab user directory; wrapper for built-in [`userpath`](https://www.mathworks.com/help/matlab/ref/userpath.html) | `Folder` |
 | `File.ofMatlabElement` | Path of Matlab file on the Matlab search path | `File` |
 | `Folder.ofMatlabElement` | Folder of Matlab file on the Matlab search path | `Folder` |
 | `File.ofCaller` | Path of Matlab file executing this method | `File` |
