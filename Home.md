@@ -28,99 +28,98 @@ Example:
 
 ### Type conversions 
 
-| Class | Method | Description | Return type
+| Method | Class | Description | Return type
 |-|-|-|-|
-| `File`/`Folder` | `string`| Convert to string | `string `|
-| `File`/`Folder` | `char` | Convert to char array | `char `|
-| `File`/`Folder` | `cellstr` | Convert to cell of char arrays | `cell `|
+| `string`| `File`/`Folder` | Convert to string | `string `|
+| `char` | `File`/`Folder` | Convert to char array | `char `|
+| `cellstr` | `File`/`Folder` | Convert to cell of char arrays | `cell `|
 
 ### Properties
 
-| Class | Method | Description | Return type
+| Method | Class | Description | Return type
 |-|-|-|-|
-| `File`/`Folder` | `name` | File or folder name without directory | `File`/`Folder` |
-| `File`/`Folder` | `parent` | Parent directory | `Folder` |
-| `File`/`Folder` | `root` | First directory element of absolute paths | `Folder` |
-| `File` | `stem` | File name without extension | `string` |
-| `File` | `extension` | File extension | `string` |
-| `File`/`Folder` | `parts` | Split path into list comprising root, folders and name | `string` |
-| `File`/`Folder` | `strlength` | Number of characters in the path string | `double` |
-| `File`/`Folder` | `absolute` | Absolute path assuming the current working directory as reference | `File`/`Folder` |
-| `File`/`Folder` | `relative` | Path relative to reference directory | `File`/`Folder` |
-| `File`/`Folder` | `hasName`, `hasNotName` | Whether name matches pattern | `logical` |
-| `File`/`Folder` | `hasParent`, `hasNotParent` | Whether parent directory matches pattern | `logical` |
-| `File`/`Folder` | `hasRoot`, `hasNotRoot` | Whether root matches pattern | `logical` |
-| `File` | `hasStem`, `hasNotStem` | Whether file name without extension matches pattern | `logical` |
-| `File` | `hasExtension`, `hasNotExtension` | Whether extension matches pattern | `logical` |
-| `File`/`Folder` | `isAbsolute`, `isRelative` | Whether path is absolute or relative | `logical` |
+| `name` | `File`/`Folder` | File or folder name without directory | `File`/`Folder` |
+| `parent` | `File`/`Folder` | Parent directory | `Folder` |
+| `root` | `File`/`Folder` | First directory element of absolute paths | `Folder` |
+| `stem` | `File` | File name without extension | `string` |
+| `extension` | `File` | File extension | `string` |
+| `parts` | `File`/`Folder` | Split path into list comprising root, folders and name | `string` |
+| `strlength` | `File`/`Folder` | Number of characters in the path string | `double` |
+| `absolute` | `File`/`Folder` | Absolute path assuming the current working directory as reference | `File`/`Folder` |
+| `relative` | `File`/`Folder` | Path relative to reference directory | `File`/`Folder` |
+| `hasName`, `hasNotName` | `File`/`Folder` | Whether name matches pattern | `logical` |
+| `hasParent`, `hasNotParent` | `File`/`Folder` | Whether parent directory matches pattern | `logical` |
+| `hasRoot`, `hasNotRoot` | `File`/`Folder` | Whether root matches pattern | `logical` |
+| `hasStem`, `hasNotStem` | `File` | Whether file name without extension matches pattern | `logical` |
+| `hasExtension`, `hasNotExtension` | `File` | Whether extension matches pattern | `logical` |
+| `isAbsolute`, `isRelative` | `File`/`Folder` | Whether path is absolute or relative | `logical` |
 
 ### Join
-| Class | Method | Description | Return type
+| Method | Class | Description | Return type
 |-|-|-|-|
-| `Folder` | `/`, `\`, `append` | Join paths. Deduce if file or folder. | `File`/`Folder` |
-| `Folder` | `appendFile` | Join folder and file path. | `File` |
-| `Folder` | `appendFolder` | Join two folder paths. | `Folder` |
+| `/`, `\`, `append` | `Folder` | Join paths. Deduce if file or folder. | `File`/`Folder` |
+| `appendFile` | `Folder` | Join folder and file path. | `File` |
+| `appendFolder` | `Folder` | Join two folder paths. | `Folder` |
 
 ### Edit
-| Class | Method | Description | Return type
+| Method | Class | Description | Return type
 |-|-|-|-|
-| `File`/`Folder` | `setName` | Set file or folder name without directory | `File`/`Folder` |
-| `File`/`Folder` | `setParent` | Set parent directory | `File`/`Folder` |
-| `File`/`Folder` | `setRoot` | Set first directory element | `File`/`Folder` |
-| `File` | `setStem` | Set file name without extension | `File` |
-| `File` | `setExtension` | Set file extension | `File` |
-| `File`/`Folder` | `addSuffix` | Add string to the end of the path | `File`/`Folder` |
-| `File` | `addStemSuffix` | Add string to the end of the file stem | `File` |
+| `setName` | `File`/`Folder` | Set file or folder name without directory | `File`/`Folder` |
+| `setParent` | `File`/`Folder` | Set parent directory | `File`/`Folder` |
+| `setRoot` | `File`/`Folder` | Set first directory element | `File`/`Folder` |
+| `setStem` | `File` | Set file name without extension | `File` |
+| `setExtension` | `File` | Set file extension | `File` |
+| `addSuffix` | `File`/`Folder` | Add string to the end of the path | `File`/`Folder` |
+| `addStemSuffix` | `File` | Add string to the end of the file stem | `File` |
 
 ### Compare
-| Class | Method | Description | Return type
+| Method | Class | Description | Return type
 |-|-|-|-|
-| `File`/`Folder` | `==`, `eq` | Whether path strings are equal | `logical` |
-| `File`/`Folder` | `~=`, `ne` | Whether path strings are unequal | `logical` |
+| `==`, `eq` | `File`/`Folder` | Whether path strings are equal | `logical` |
+| `~=`, `ne` | `File`/`Folder` | Whether path strings are unequal | `logical` |
 
 ### Filter 
-| Class | Method | Description | Return type
+| Method | Class | Description | Return type
 |-|-|-|-|
-| `File`/`Folder` | `whereNameIs`, `whereNameIsNot` | Select paths where name matches pattern | `File`/`Folder` |
-| `File`/`Folder` | `whereParentIs`, `whereParentIsNot` | Select paths where parent directory matches pattern| `File`/`Folder` |
-| `File`/`Folder` | `whereRootIs`, `whereRootIsNot` | Select paths where root matches pattern | `File`/`Folder` |
-| `File` | `whereStemIs`, `whereStemIsNot` | Select paths where stem matches pattern | `File` |
-| `File` | `whereExtensionIs`, `whereExtensionIsNot` | Select paths where extension matches pattern | `File` |
+| `whereNameIs`, `whereNameIsNot` | `File`/`Folder` | Select paths where name matches pattern | `File`/`Folder` |
+| `whereParentIs`, `whereParentIsNot` | `File`/`Folder` | Select paths where parent directory matches pattern| `File`/`Folder` |
+| `whereRootIs`, `whereRootIsNot` | `File`/`Folder` | Select paths where root matches pattern | `File`/`Folder` |
+| `whereStemIs`, `whereStemIsNot` | `File` | Select paths where stem matches pattern | `File` |
+| `whereExtensionIs`, `whereExtensionIsNot` | `File` | Select paths where extension matches pattern | `File` |
 
 ### File system interaction
-| Class | Method | Description | Return type
+| Method | Class | Description | Return type
 |-|-|-|-|
-| `File`/`Folder` | `exists`| Whether file or folder exists in filesystem | `logical` |
-| `File`/`Folder` | `mustExist` | Raise error if file or folder does not exist | - |
-| `File`/`Folder` | `dir` | Wrapper for built-in [`dir`](https://www.mathworks.com/help/matlab/ref/dir.html) | `struct` |
-| `File`/`Folder` | `modifiedDate` | Date and time of last modification | `datetime` |
-| `File` | `createEmptyFile` | Create an empty file | - |
-| `File` | `fopen` | Wrapper for built-in [`fopen`](https://www.mathworks.com/help/matlab/ref/fopen.html) | `double`; `char` |
-| `File` | `open` | Open file and return file ID and `onCleanup` object, which closes the file on destruction. Create parent folder if necessary. Raise error on failure. | `double`; `onCleanup` |
-| `File` | `readText` | Read text file | `string` |
-| `File` | `writeText` | Write text file | - |
-| `File` | `copy` | Copy file to new file path | - |
-| `File` | `copyToFolder` | Copy file to folder preserving the file name | - |
-| `File` | `move` | Move file to new file path (rename) | - |
-| `File` | `moveToFolder` | Move file to folder preserving the file name | - |
-| `File` | `delete` | Delete file if it exists | - |
-| `File` | `bytes` | File size in bytes | - |
-| `Folder` | `cd` | Wrapper for built-in [`cd`](https://www.mathworks.com/help/matlab/ref/cd.html) | `Folder` |
-| `Folder` | `mkdir` | Create folder if it does not already exist | - |
-| `Folder` | `listFiles` | List files in that folder | `File` |
-| `Folder` | `listDeepFiles` | List files in that folder and all subdirectories | `File` |
-| `Folder` | `tempFile` | Append random unique file name | `File` |
-| `Folder` | `rmdir` | Wrapper for built-in [`rmdir`](https://www.mathworks.com/help/matlab/ref/rmdir.html) | - |
-
+| `exists` | `File`/`Folder` | Whether file or folder exists in filesystem | `logical` |
+| `mustExist` | `File`/`Folder` | Raise error if file or folder does not exist | - |
+| `dir` | `File`/`Folder` | Wrapper for built-in [`dir`](https://www.mathworks.com/help/matlab/ref/dir.html) | `struct` |
+| `modifiedDate` | `File`/`Folder` | Date and time of last modification | `datetime` |
+| `createEmptyFile` | `File` | Create an empty file | - |
+| `fopen` | `File` | Wrapper for built-in [`fopen`](https://www.mathworks.com/help/matlab/ref/fopen.html) | `double`; `char` |
+| `open` | `File` | Open file and return file ID and `onCleanup` object, which closes the file on destruction. Create parent folder if necessary. Raise error on failure. | `double`; `onCleanup` |
+| `readText` | `File` | Read text file | `string` |
+| `writeText` | `File` | Write text file | - |
+| `copy` | `File` | Copy file to new file path | - |
+| `copyToFolder` | `File` | Copy file to folder preserving the file name | - |
+| `move` | `File` | Move file to new file path (rename) | - |
+| `moveToFolder` | `File` | Move file to folder preserving the file name | - |
+| `delete` | `File` | Delete file if it exists | - |
+| `bytes` | `File` | File size in bytes | - |
+| `cd` | `Folder` | Wrapper for built-in [`cd`](https://www.mathworks.com/help/matlab/ref/cd.html) | `Folder` |
+| `mkdir` | `Folder` | Create folder if it does not already exist | - |
+| `listFiles` | `Folder` | List files in that folder | `File` |
+| `listDeepFiles` | `Folder` | List files in that folder and all subdirectories | `File` |
+| `tempFile` | `Folder` | Append random unique file name | `File` |
+| `rmdir` | `Folder` | Wrapper for built-in [`rmdir`](https://www.mathworks.com/help/matlab/ref/rmdir.html) | - |
 
 ### Array
-| Class | Method | Description | Return type
+| Method | Class| Description | Return type
 |-|-|-|-|
-| `File`/`Folder` | `isEmpty` | Check if array is empty | `logical` |
-| `File`/`Folder` | `count` | Number of elements | `double` |
-| `File`/`Folder` | `sort` | Sort by path string | `File`/`Folder`; `double` |
-| `File`/`Folder` | `unique_` | Wrapper for built-in [`unique`](https://www.mathworks.com/help/matlab/ref/unique.html) | `File`/`Folder`; `double`; `double` |
-| `File`/`Folder` | `deal` | Distribute array objects among output arguments | `File`/`Folder`; `File`/`Folder`; ... |
+| `isEmpty` | `File`/`Folder` | Check if array is empty | `logical` |
+| `count` | `File`/`Folder` | Number of elements | `double` |
+| `sort` | `File`/`Folder` | Sort by path string | `File`/`Folder`; `double` |
+| `unique_` | `File`/`Folder` | Wrapper for built-in [`unique`](https://www.mathworks.com/help/matlab/ref/unique.html) | `File`/`Folder`; `double`; `double` |
+| `deal` | `File`/`Folder` | Distribute array objects among output arguments | `File`/`Folder`; `File`/`Folder`; ... |
 
 ### Factories
 | Method | Description | Return type
@@ -135,7 +134,7 @@ Example:
 | `Folder.ofCaller` | Folder of Matlab file executing this method | `Folder` |
 
 ### Other
-| Class | Method | Description | Return type
+| Method | Class | Description | Return type
 |-|-|-|-|
-| `File`/`Folder` | `disp` | Display in console | - |
-| `File`/`Folder` | `help` | Open documentation web page | - |
+| `disp` | `File`/`Folder` | Display in console | - |
+| `help` | `File`/`Folder` | Open documentation web page | - |
