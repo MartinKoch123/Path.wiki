@@ -99,10 +99,10 @@ Example:
 | `open` | `File` | Open file and return file ID and `onCleanup` object, which closes the file on destruction. Create parent folder if necessary. Raise error on failure. | `double`; `onCleanup` |
 | `readText` | `File` | Read text file | `string` |
 | `writeText` | `File` | Write text file | - |
-| `copy` | `File` | Copy file to new file path | - |
-| `copyToFolder` | `File` | Copy file to folder preserving the file name | - |
-| `move` | `File` | Move file to new file path (rename) | - |
-| `moveToFolder` | `File` | Move file to folder preserving the file name | - |
+| `copy` | `File`/`Folder` | Copy to new path | - |
+| `copyToFolder` | `File`/`Folder` | Copy into folder preserving the original name | - |
+| `move` | `File`/`Folder` | Move to new path (rename) | - |
+| `moveToFolder` | `File`/`Folder` | Move into folder preserving the original name | - |
 | `delete` | `File` | Delete file if it exists | - |
 | `bytes` | `File` | File size in bytes | - |
 | `cd` | `Folder` | Wrapper for built-in [`cd`](https://www.mathworks.com/help/matlab/ref/cd.html) | `Folder` |
