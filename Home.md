@@ -108,7 +108,9 @@ Example:
 | `cd` | `Folder` | Wrapper for built-in [`cd`](https://www.mathworks.com/help/matlab/ref/cd.html) | `Folder` |
 | `mkdir` | `Folder` | Create folder if it does not already exist | - |
 | `listFiles` | `Folder` | List files in that folder | `File` |
-| `listDeepFiles` | `Folder` | List files in that folder and all subdirectories | `File` |
+| `listDeepFiles` | `Folder` | List files in that folder and all its subdirectories | `File` |
+| `listFolders` | `Folder` | List directories in that folder | `Folder` |
+| `listDeepFolders` | `Folder` | List directories and subdirectories in that folder | `Folder` |
 | `tempFile` | `Folder` | Append random unique file name | `File` |
 | `rmdir` | `Folder` | Wrapper for built-in [`rmdir`](https://www.mathworks.com/help/matlab/ref/rmdir.html) | - |
 
