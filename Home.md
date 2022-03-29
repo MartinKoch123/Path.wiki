@@ -47,11 +47,7 @@ Example:
 | `strlength` | `File`/`Folder` | Number of characters in the path string | `double` |
 | `absolute` | `File`/`Folder` | Absolute path assuming the current working directory as reference | `File`/`Folder` |
 | `relative` | `File`/`Folder` | Path relative to reference directory | `File`/`Folder` |
-| `hasName`, `hasNotName` | `File`/`Folder` | Whether name matches pattern | `logical` |
-| `hasParent`, `hasNotParent` | `File`/`Folder` | Whether parent directory matches pattern | `logical` |
-| `hasRoot`, `hasNotRoot` | `File`/`Folder` | Whether root matches pattern | `logical` |
-| `hasStem`, `hasNotStem` | `File` | Whether file name without extension matches pattern | `logical` |
-| `hasExtension`, `hasNotExtension` | `File` | Whether extension matches pattern | `logical` |
+| `is` | `File`/`Folder` | Whether properties match patterns | `logical` |
 | `isAbsolute`, `isRelative` | `File`/`Folder` | Whether path is absolute or relative | `logical` |
 
 ### Join
@@ -81,11 +77,7 @@ Example:
 ### Filter 
 | Method | Class | Description | Return type
 |-|-|-|-|
-| `whereNameIs`, `whereNameIsNot` | `File`/`Folder` | Select paths where name matches pattern | `File`/`Folder` |
-| `whereParentIs`, `whereParentIsNot` | `File`/`Folder` | Select paths where parent directory matches pattern| `File`/`Folder` |
-| `whereRootIs`, `whereRootIsNot` | `File`/`Folder` | Select paths where root matches pattern | `File`/`Folder` |
-| `whereStemIs`, `whereStemIsNot` | `File` | Select paths where stem matches pattern | `File` |
-| `whereExtensionIs`, `whereExtensionIsNot` | `File` | Select paths where extension matches pattern | `File` |
+| `where` | `File`/`Folder` | Select paths where properties match patterns | `File`/`Folder` |
 
 ### File system interaction
 | Method | Class | Description | Return type
