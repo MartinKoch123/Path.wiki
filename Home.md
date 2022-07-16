@@ -18,7 +18,7 @@ The objects allow you to use the methods listed below.
 
 Example:
 ```Matlab
->> files.whereExtensionIs(".slx").stem
+>> files.where(Extension=".slx").stem
 
     "FlyingCar"    "DrivingPlane"
 ```
