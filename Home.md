@@ -67,6 +67,7 @@ Example:
 | `setExtension` | `File` | Set file extension | `File` |
 | `addSuffix` | `File`/`Folder` | Add string to the end of the path | `File`/`Folder` |
 | `addStemSuffix` | `File` | Add string to the end of the file stem | `File` |
+| `regexprep` | `File`/`Folder` | Wrapper for built-in [`regexprep`](https://www.mathworks.com/help/matlab/ref/regexprep.html) | `File`/`Folder` |
 
 ### Compare
 | Method | Class | Description | Return type
